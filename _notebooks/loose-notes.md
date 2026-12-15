@@ -9,7 +9,7 @@ order: 2
 slug: loose-notes
 
 description: >
-  Occasional, personal notes on my work, life and journey as a data scientist. Less data, more feelings, doubts and fears. And some wins.
+  Occasional, personal notes on my work, life and journey as a data scientist. Less data, more feelings, doubts and fears. And the coccasional wins.
 
 thumbnail: /images/notebooks/loose-notes/loose-notes-square.png
 image: /images/notebooks/loose-notes/loose-notes.png
