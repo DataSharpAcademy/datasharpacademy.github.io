@@ -57,6 +57,11 @@ baseurl: ""
 # Each notebook post links to its matching folder beneath this repository path.
 notebook_code_url: "https://github.com/DataSharpAcademy/datasharpacademy.github.io/tree/master/_postcode"
 
+# Paste your PayPal-hosted donation/payment URL here to show the footer button.
+# Leave blank to hide it. No PayPal credentials or API keys are needed.
+# Preview placeholder: replace "#" with your real PayPal URL before publishing.
+support_url: "https://www.paypal.com/donate/?hosted_button_id=5ZZ2RU3BG4ZA4"
+
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)

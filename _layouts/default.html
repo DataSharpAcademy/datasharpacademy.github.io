@@ -161,6 +161,16 @@
             <div class="container">
                 <footer class="footer">
 
+                    {% assign support_url = site.support_url | strip %}
+                    {% if support_url != "" %}
+                    <div class="footer-support">
+                        <p>Enjoying this website?</p>
+                        <a class="support-button" href="{{ support_url | escape }}" target="_blank" rel="noopener noreferrer">
+                            Support me by buying my next cup of coffee
+                        </a>
+                    </div>
+                    {% endif %}
+
                     {% include svg-icons.html %}
 
                     <div class="footer-text">
