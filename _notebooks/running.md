@@ -3,7 +3,7 @@ layout: default
 title: Running
 permalink: /notebooks/running/
 
-status: active          # active | planned | complete
+status: complete          # active | planned | complete
 order: 1
 
 slug: running
