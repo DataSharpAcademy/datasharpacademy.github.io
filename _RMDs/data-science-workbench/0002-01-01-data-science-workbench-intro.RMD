@@ -11,7 +11,7 @@ project: data-science-workbench
 summary: >
   The first decision you often have to make is choosing the right data source. Opting for the wrong one can make your job incredibly difficult.
 
-status: published
+status: unpublished
 
 image: /images/notebooks/data-science-workbench/main.png
 
